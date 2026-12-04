@@ -1,0 +1,30 @@
+{
+ "BoolQ": {
+  "acc": 0.683,
+  "n": 300
+ },
+ "RTE": {
+  "acc": 0.751,
+  "n": 277
+ },
+ "ARC-Easy": {
+  "acc": 0.637,
+  "n": 300
+ },
+ "ARC-Challenge": {
+  "acc": 0.397,
+  "n": 300
+ },
+ "OpenBookQA": {
+  "acc": 0.41,
+  "n": 300
+ },
+ "HellaSwag": {
+  "acc": 0.33,
+  "n": 300
+ },
+ "WinoGrande": {
+  "acc": 0.493,
+  "n": 300
+ }
+}

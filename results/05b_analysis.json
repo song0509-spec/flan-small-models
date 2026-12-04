@@ -1,0 +1,121 @@
+{
+ "gsm8k_paired": {
+  "base_vs_sft_instr": {
+   "only_base": 23,
+   "only_sft_instr": 13,
+   "p": 0.132
+  },
+  "base_vs_sft_noinstr": {
+   "only_base": 19,
+   "only_sft_noinstr": 8,
+   "p": 0.052
+  },
+  "sft_instr_vs_sft_noinstr": {
+   "only_sft_instr": 15,
+   "only_sft_noinstr": 14,
+   "p": 1.0
+  }
+ },
+ "unseen_paired_vs_base": {
+  "sft_instr": {
+   "BoolQ": [
+    10,
+    16,
+    0.33
+   ],
+   "RTE": [
+    3,
+    5,
+    0.73
+   ],
+   "ARC-Easy": [
+    22,
+    39,
+    0.04
+   ],
+   "ARC-Challenge": [
+    26,
+    46,
+    0.024
+   ],
+   "OpenBookQA": [
+    27,
+    50,
+    0.012
+   ],
+   "HellaSwag": [
+    25,
+    19,
+    0.45
+   ],
+   "WinoGrande": [
+    0,
+    3,
+    0.25
+   ],
+   "ALL": [
+    113,
+    178,
+    0.00017
+   ]
+  },
+  "sft_noinstr": {
+   "BoolQ": [
+    23,
+    28,
+    0.58
+   ],
+   "RTE": [
+    23,
+    16,
+    0.34
+   ],
+   "ARC-Easy": [
+    24,
+    39,
+    0.077
+   ],
+   "ARC-Challenge": [
+    31,
+    44,
+    0.17
+   ],
+   "OpenBookQA": [
+    26,
+    53,
+    0.0032
+   ],
+   "HellaSwag": [
+    31,
+    44,
+    0.17
+   ],
+   "WinoGrande": [
+    6,
+    5,
+    1
+   ],
+   "ALL": [
+    164,
+    229,
+    0.0012
+   ]
+  }
+ },
+ "_note": "[x,y,p] = questions only base got right, only the tuned model got right, exact McNemar p",
+ "calc_sft_instr": {
+  "annotations_correct": 281,
+  "annotations_wrong": 18,
+  "wrong_answers": 68,
+  "wrong_with_arith_slip": 13,
+  "wrong_fewer_steps_than_gold": 29,
+  "right_answers": 32,
+  "right_fewer_steps_than_gold": 1,
+  "avg_len_chars": 256.76
+ },
+ "avg_len_chars": {
+  "base": 1017.22,
+  "sft_instr": 256.76,
+  "sft_noinstr": 488.76
+ }
+}
